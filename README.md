@@ -15,9 +15,9 @@ Housing Price Dataset with 545 records and 13 features.
 6. Interpretation of regression coefficients
 
 ## Evaluation Metrics
-- MAE:
-- MSE:
-- R² Score:
+- MAE
+- MSE
+- R² Score
 
 ## Conclusion
 The model explains a significant portion of variance in house prices and demonstrates the impact of features such as area, bathrooms, and air conditioning.
